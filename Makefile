@@ -11,7 +11,7 @@ EXTRA_SOURCE_FILES := \
 
 # see https://github.com/goreleaser/goreleaser
 # renovate: datasource=github-releases depName=goreleaser/goreleaser extractVersion=^v?(?<version>2\..+)
-GORELEASER_VERSION := 2.18.2
+GORELEASER_VERSION := 2.20.4
 
 all: build
 

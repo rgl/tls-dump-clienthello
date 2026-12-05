@@ -5,8 +5,8 @@ edition = "2024"
 build = "build.rs"
 
 [dependencies]
-rustls = "0.23.45"
-ureq = { version = "3.4.2", features = ["rustls", "platform-verifier"] }
+rustls = "0.23.48"
+ureq = { version = "3.5.2", features = ["rustls", "platform-verifier"] }
 
 [build-dependencies]
-built = "0.8.1"
+built = "0.9.0"

@@ -109,29 +109,29 @@ choco install -y netfx-4.8.1-devpack
 
 # install the .net development tools.
 # see https://community.chocolatey.org/packages/dotnet-sdk
-choco install -y dotnet-sdk --version 10.0.401 # dotnet 10.0.12
+choco install -y dotnet-sdk --version 10.0.404 # dotnet 10.0.15
 
 # install the go development tools.
 # see https://community.chocolatey.org/packages/go
-choco install -y go --version 1.27.1
+choco install -y go --version 1.27.4
 
 # install the java development tools.
 # see https://community.chocolatey.org/packages/temurin25
 # see https://community.chocolatey.org/packages/gradle
-choco install -y temurin25 --version 25.0.1.8 # jdk 25.0.1.8
-choco install -y gradle --version 9.8.0
+choco install -y temurin25 --version 25.0.5.1 # jdk 25.0.5.1
+choco install -y gradle --version 9.9.3
 
 # install the node.js development tools.
 # see https://community.chocolatey.org/packages/nodejs-lts
-choco install -y nodejs-lts --version 24.21.0
+choco install -y nodejs-lts --version 26.14.0
 
 # install the rust development tools.
 # see https://community.chocolatey.org/packages/rust-ms
 choco install -y visualstudio2019-workload-vctools
-choco install -y rust-ms --version 1.98.1
+choco install -y rust-ms --version 1.99.1
 
 # install the erlang development tools.
 # see https://community.chocolatey.org/packages/erlang
 # see https://community.chocolatey.org/packages/rebar3
-choco install -y erlang --version 29.1.1
-choco install -y rebar3 --version 3.27.1
+choco install -y erlang --version 29.1.3
+choco install -y rebar3 --version 3.28.0
